@@ -1,0 +1,42 @@
+LOAN APPROVAL PREDICTION REPORT
+==================================================
+
+Dataset Shape:
+(614, 12)
+
+Columns:
+
+- Gender
+- Married
+- Dependents
+- Education
+- Self_Employed
+- ApplicantIncome
+- CoapplicantIncome
+- LoanAmount
+- Loan_Amount_Term
+- Credit_History
+- Property_Area
+- Loan_Status
+
+Accuracy:
+74.8%
+
+Classification Report
+              precision    recall  f1-score   support
+
+           0       0.75      0.42      0.54        43
+           1       0.75      0.93      0.83        80
+
+    accuracy                           0.75       123
+   macro avg       0.75      0.67      0.68       123
+weighted avg       0.75      0.75      0.73       123
+
+
+Confusion Matrix
+[[18 25]
+ [ 6 74]]
+
+Conclusion
+
+The Random Forest model was trained successfully and can predict whether a loan application is likely to be approved or rejected.
